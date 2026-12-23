@@ -82,3 +82,10 @@ FacultyLocator/
 
 To reduce the time students spend searching for faculty by providing faculty availability information during college working hours.
 
+## Project Screenshots
+
+### Login Page
+![Login Page](login.png)
+
+### Faculty Availability
+![Faculty Availability](faculty-availability.png)
